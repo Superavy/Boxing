@@ -17,10 +17,10 @@ const btnMenu = document.getElementById("btn-menu");
 
 const W = 960;
 const H = 540;
-const RING_LEFT = 210;
-const RING_RIGHT = 750;
-const GROUND_Y = 425;
-const FIGHTER_SCALE = 0.56;
+const RING_LEFT = 330;
+const RING_RIGHT = 630;
+const GROUND_Y = 465;
+const FIGHTER_SCALE = 0.24;
 const FRAMES = 6; // 0:Idle, 1:Walk, 2:Punch, 3:Block, 4:Hurt, 5:KO
 
 const assets = {
