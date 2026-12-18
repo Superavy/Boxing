@@ -93,7 +93,7 @@ function loadImage(src) {
 async function initAssets() {
   try {
     const [stage, redImg, blueImg] = await Promise.all([
-      loadImage("./assets/images/stage_bridge.jpeg"),
+      loadImage("./assets/images/stage_bridge.jpg"),
       loadImage("./assets/images/boxer_red.png"),
       loadImage("./assets/images/boxer_blue.png"),
     ]);
