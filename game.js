@@ -343,7 +343,7 @@ function drawFighter(f, sheet) {
   ctx.drawImage(sheet, sx, sy, sw, sh, -dw / 2, -dh, dw, dh);
   ctx.restore();
 }
-}
+
 
 function drawHUD() {
   const barW = 340;
