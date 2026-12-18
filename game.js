@@ -325,15 +325,24 @@ function drawFighter(f, sheet) {
   if (!sheet) return;
   const fw = sheet.width / FRAMES;
   const fh = sheet.height;
-  const cropH = fh * 0.80;
-  const dw = fw * FIGHTER_SCALE * 2.1;
-  const dh = cropH * FIGHTER_SCALE * 2.1;
+
+  // Trim outer padding and bottom label row inside each frame
+  const sx = f.frame * fw + fw * 0.08;
+  const sy = fh * 0.24;
+  const sw = fw * 0.84;
+  const sh = fh * 0.56;
+
+  const targetHeight = 175;
+  const aspect = sw / sh;
+  const dh = targetHeight;
+  const dw = dh * aspect;
 
   ctx.save();
   ctx.translate(f.x, GROUND_Y);
   ctx.scale(f.facing, 1);
-  ctx.drawImage(sheet, f.frame * fw, 0, fw, cropH, -dw / 2, -dh + 18, dw, dh);
+  ctx.drawImage(sheet, sx, sy, sw, sh, -dw / 2, -dh, dw, dh);
   ctx.restore();
+}
 }
 
 function drawHUD() {
